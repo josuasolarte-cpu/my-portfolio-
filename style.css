@@ -309,9 +309,20 @@ header {
     border-color: var(--gold);
 }
 
+/* SKILL LOGO IMAGES */
 .skill-icon {
-    font-size: 40px;
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: #FFFFFF;
+    padding: 6px;
+    border-radius: 10px;
     margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.skill-card:hover .skill-icon {
+    transform: scale(1.1);
 }
 
 .skill-card h3 {
